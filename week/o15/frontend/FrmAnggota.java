@@ -201,6 +201,8 @@ public class FrmAnggota extends JFrame {
     }
 
     public static void main(String[] args) {
-        SwingUtilities.invokeLater(() -> new FrmAnggota().setVisible(true));
-    }
+            DarkTheme.apply();
+            SwingUtilities.invokeLater(() -> new FrmKategori().setVisible(true));
+        }
+
 }
